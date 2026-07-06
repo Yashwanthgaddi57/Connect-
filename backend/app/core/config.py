@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
     
     # CORS
-    BACKEND_CORS_ORIGINS: str = '["http://localhost:3000"]'
+    BACKEND_CORS_ORIGINS: str = '["http://localhost:3000", "https://connect-kfl5.onrender.com", "https://voiceconnect-c916.onrender.com"]'
     
     @property
     def cors_origins(self) -> List[str]:
